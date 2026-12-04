@@ -62,18 +62,12 @@
 		}
 	</style>
 
+	<script src="jquery-3.7.1.min.js?v=47"></script>
+	<script src="pageStuff.js?v=47"></script>
 	<script>
-		function logEntryToWorker(eventDescription, mode = 'normal') {
-			const workerURL = 'https://triquence.org/pvent';
-			const payload = { mode: mode, eventDesc: eventDescription };
-
-			fetch(workerURL, {
-			method: 'POST',
-			headers: { 'Content-Type': 'application/json' },
-			body: JSON.stringify(payload)
-			}).catch(err => console.error('log failed:', err));
-		}
-	</script>
+		pS.logEntry("jljcd, oldies");
+	</script>  
+	
 </head>
 
 <body>
@@ -98,10 +92,6 @@
 			<p class="link"><a href="invention/photo-and-sketch.html">When the wind is calm</a></p>
 		</div>
 	</div>
-
-	<script>
-		logEntryToWorker('oldies');
-	</script>
 </body>
 
 </html>
